@@ -36,10 +36,10 @@ docs      kubernetes/website  nushell.github.io  aya-rs/book  actix/examples  ru
 ```
 $ cat ~/notes/ops
 
-monitoring   sized zabbix caches by measured use            → cpu 36 → 12 cores, same throughput
-clickhouse   4 shards were set up as 2 shards × 2 replicas  → no more missing rows, 19 TB freed
-memory       glibc arena fragmentation, moved to mimalloc   → 2000 → 250 MiB per pod
-websocket    single instance → multi-replica with drain     → agents reconnect in under 1 s on deploy
+monitoring   size caches by measured use, not by guess     → a third of the cpu, same throughput
+storage      check that the topology matches the design    → complete reads, less disk
+memory       suspect the allocator, not only the code      → a fraction of the memory per pod
+services     drain connections, run more than one replica  → deploys nobody notices
 ```
 
 ---
