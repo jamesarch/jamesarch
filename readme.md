@@ -24,7 +24,10 @@ A web browser you control through an API, ready to run in the cloud.
 
 ## At work
 
-- **Control plane for 19,000+ nodes.** Designed and run by me, built in Rust. Agents dial out, so it reaches machines behind NAT. Multiple replicas with graceful drain keep rolling upgrades under one second of downtime per agent.
+- **Control plane for 19,000+ nodes.** Designed and run by me, built in Rust. All three replicas together hold every connection on about 0.3 CPU cores and 2 GB of memory in steady state.
+  - Agents dial out, so it reaches machines behind NAT.
+  - Existing Ansible playbooks run through it unchanged, with one line in the inventory.
+  - Graceful drain keeps rolling upgrades under one second of downtime per agent.
 - **Query gateway over 13 billion log rows.** Translates Elasticsearch queries into ClickHouse SQL, so Kibana keeps working on a much cheaper store.
 - **Root cause of silently incomplete queries.** Dashboards looked healthy while queries skipped part of the data. I traced it to a wrong shard topology, fixed it, and turned the check into an alert.
 - **Performance and cost.** Cut a monitoring system's CPU use by two thirds, and one service's memory by almost 90% by replacing its allocator.
