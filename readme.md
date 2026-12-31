@@ -24,7 +24,7 @@ A web browser you control through an API, ready to run in the cloud.
 
 ## At work
 
-- **One control room for 19,000+ machines.** I designed and wrote the system, in Rust, that manages them all over the world, even behind home routers. Updating it interrupts them for less than a second.
+- **One control room for 19,000+ machines.** I designed and run the system, built in Rust, that manages them all over the world, even behind home routers. Updating it interrupts them for less than a second.
 - **Search across 13 billion log lines.** I built the gateway that lets a familiar search screen run on a much cheaper database.
 - **The bug nobody saw.** Reports looked fine, but the database was quietly leaving out part of the data. I traced it to the cause, fixed it, and added an alarm so it can't come back unnoticed.
 - **Doing more with less.** I cut a monitoring system's CPU use by two thirds, and one service's memory by almost 90%.
