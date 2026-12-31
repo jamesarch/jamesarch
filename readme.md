@@ -2,7 +2,7 @@
 
 I keep large systems running, and I build the tools I wish I had.
 
-**10 years in infrastructure, 8 of them fully remote.** Day to day I look after a platform of more than 19,000 machines around the world. In my own time I write open source in Rust.
+**10 years in infrastructure, 8 of them fully remote.** Day to day I look after a platform of 19,000+ nodes around the world. In my own time I write open source in Rust.
 
 ## Things I've built
 
@@ -24,10 +24,10 @@ A web browser you control through an API, ready to run in the cloud.
 
 ## At work
 
-- **One control room for 19,000+ machines.** I designed and run the system, built in Rust, that manages them all over the world, even behind home routers. Updating it interrupts them for less than a second.
-- **Search across 13 billion log lines.** I built the gateway that lets a familiar search screen run on a much cheaper database.
-- **The bug nobody saw.** Reports looked fine, but the database was quietly leaving out part of the data. I traced it to the cause, fixed it, and added an alarm so it can't come back unnoticed.
-- **Doing more with less.** I cut a monitoring system's CPU use by two thirds, and one service's memory by almost 90%.
+- **Control plane for 19,000+ nodes.** Designed and run by me, built in Rust. Agents dial out, so it reaches machines behind NAT. Multiple replicas with graceful drain keep rolling upgrades under one second of downtime per agent.
+- **Query gateway over 13 billion log rows.** Translates Elasticsearch queries into ClickHouse SQL, so Kibana keeps working on a much cheaper store.
+- **Root cause of a silent data loss.** Dashboards looked healthy while queries skipped part of the data. I traced it to a wrong shard topology, fixed it, and turned the check into an alert.
+- **Performance and cost.** Cut a monitoring system's CPU use by two thirds, and one service's memory by almost 90% by replacing its allocator.
 
 Mostly with Rust, Go, Python, Kubernetes, ClickHouse and Ansible. AI agents write much of the code; I find the problem, decide the design and check that it really works.
 
