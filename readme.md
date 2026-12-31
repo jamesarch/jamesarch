@@ -26,7 +26,7 @@ A web browser you control through an API, ready to run in the cloud.
 
 - **Control plane for 19,000+ nodes.** Designed and run by me, built in Rust. Agents dial out, so it reaches machines behind NAT. Multiple replicas with graceful drain keep rolling upgrades under one second of downtime per agent.
 - **Query gateway over 13 billion log rows.** Translates Elasticsearch queries into ClickHouse SQL, so Kibana keeps working on a much cheaper store.
-- **Root cause of a silent data loss.** Dashboards looked healthy while queries skipped part of the data. I traced it to a wrong shard topology, fixed it, and turned the check into an alert.
+- **Root cause of silently incomplete queries.** Dashboards looked healthy while queries skipped part of the data. I traced it to a wrong shard topology, fixed it, and turned the check into an alert.
 - **Performance and cost.** Cut a monitoring system's CPU use by two thirds, and one service's memory by almost 90% by replacing its allocator.
 
 Mostly with Rust, Go, Python, Kubernetes, ClickHouse and Ansible. AI agents write much of the code; I find the problem, decide the design and check that it really works.
