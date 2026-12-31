@@ -40,6 +40,10 @@ $ cat /proc/impact
 $ ls -la ~/oss/
 ```
 
+**[`artifactx`](https://github.com/artifactx-rs/artifactx)** — build packages and host signed apt / yum repos, in Rust  
+`.deb` `.rpm` `.apk` `.pkg.tar.zst` from one TOML manifest · single static binary  
+[`arx-pack`](https://crates.io/crates/arx-pack) builds the deb / rpm packages in [`cargo pgrx package`](https://github.com/pgcentralfoundation/pgrx)
+
 **[`createrepo_rs`](https://github.com/jamesarch/createrepo_rs)** — Rust RPM repo metadata generator  
 `thread::scope` + `crossbeam` parallel scan · in-memory SQLite · single `VACUUM INTO` flush  
 254 pkg: `10.5s → 0.078s` (~130×) · musl static · `.deb` `.rpm` debian-src · 4 MB scratch docker  
@@ -68,7 +72,7 @@ $ cat ~/.config/runs-in-prod
 
 # things I build
 lang       rust · go · python · shell
-own        createrepo_rs  browser-autos  ghostty-patched  ansible-over-wss  vsphere-iac
+own        artifactx  createrepo_rs  browser-autos  ghostty-patched  ansible-over-wss  vsphere-iac
 
 # things I operate at scale (80B req/day · 10k agents · 200+ global nodes)
 container  kubernetes (k3s + multi-cluster)  docker  containerd
