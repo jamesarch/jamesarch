@@ -2,7 +2,7 @@
 
 I keep large systems running, and I build the tools I wish I had.
 
-**10 years in infrastructure, 8 of them fully remote.** Day to day I look after a platform with thousands of servers around the world. In my own time I write open source in Rust.
+**10 years in infrastructure, 8 of them fully remote.** Day to day I look after a platform of more than 19,000 machines around the world. In my own time I write open source in Rust.
 
 ## Things I've built
 
@@ -24,8 +24,8 @@ A web browser you control through an API, ready to run in the cloud.
 
 ## At work
 
-- **One control room for thousands of machines.** I designed and wrote the system, in Rust, that manages servers all over the world, even behind home routers. Updating it interrupts them for less than a second.
-- **Search across billions of log lines.** I built the gateway that lets a familiar search screen run on a much cheaper database.
+- **One control room for 19,000+ machines.** I designed and wrote the system, in Rust, that manages them all over the world, even behind home routers. Updating it interrupts them for less than a second.
+- **Search across 13 billion log lines.** I built the gateway that lets a familiar search screen run on a much cheaper database.
 - **The bug nobody saw.** Reports looked fine, but the database was quietly leaving out part of the data. I traced it to the cause, fixed it, and added an alarm so it can't come back unnoticed.
 - **Doing more with less.** I cut a monitoring system's CPU use by two thirds, and one service's memory by almost 90%.
 
